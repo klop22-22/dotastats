@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Результаты поиска</title>
+</head>
+<body>
+    <h2>Поиск матча Dota2</h2>
+
+    <form method="get">
+        <input type="text" name="match_id" placeholder="Match ID">
+        <button type="submit">Найти</button>
+    </form>
+
+{% for player in data.players %}
+    {{ player.personaname }}   {{ player.kills }}/{{ player.deaths }}/{{ player.assists }}<br>
+{% endfor %}
+
+
+</body>
+</html>
+
+</body>
+</html>
